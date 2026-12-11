@@ -1,0 +1,6 @@
+{
+    "remote.autoForwardPortsFallback": 0,
+    "terminal.integrated.unicodeVersion": "11",
+    "terminal.integrated.gpuAcceleration": "off",
+    "terminal.integrated.fontFamily": "Menlo, Monaco, 'Apple SD Gothic Neo', D2Coding, 'NanumGothicCoding', monospace"
+}
